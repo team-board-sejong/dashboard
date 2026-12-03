@@ -1,19 +1,82 @@
 {
- "updated": "2026-12-02T09:12:33.280Z",
+ "updated": "2026-12-03T11:49:38.936Z",
  "items": [
   {
    "feed": "주요뉴스",
-   "title": "[속보] 김정은 전용열차 베이징 출발…톈진행 가능성",
-   "source": "한겨레",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYlNwZFkyZ3g3cFl0YTlzY0lsMG56Vms3VFhMMkNuRWhFaHhaMnlMMzd1eURBWmVwRnRYb1VoN0YxendGdHVSd0VzZWpwZ2lnNTNCalFhY2d5TUdWTmh2a0J4WmFwZk9ucThpWWFhTVRfRXFSQXBvZUowSXVPWVQyUzVn?oc=5",
-   "pub": "Wed, 02 Dec 2026 07:56:00 GMT"
+   "title": "[속보] 이 대통령 “내란 이겨낸 동지들, 차별·배제 않고 존중·연대해야”…첫 ‘국민주권의날’ 기념식",
+   "source": "경향신문",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pbWhUTGRVMmpxczgxYjkwOWdkbVIyQmtwLWVpcFNGV1Z6LWY0ZFB2VzRsMFVoNEhVU0lnQ0hxajBkZllBSEt5WjI0czZNMkUyNXNNa2pCS2lfUdIBX0FVX3lxTE95Vzg4X1dDc2lZYUhTMS1XQXVOaUpHdmVDV0tPaWxYOEZZXzZmNHFBQ1FJSHhnSnFnTmNxQUlZczVJaWZPN2t0R1VCOGQ4VkpGWS1qcmZHYldLbkY5M1BZ?oc=5",
+   "pub": "Thu, 03 Dec 2026 10:43:00 GMT"
   },
   {
    "feed": "농식품부",
-   "title": "농림축산식품부·교육부, 농어촌유학 활성화 토론회(포럼) 공동 개최",
-   "source": "서울Pn",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IS1JkVDR6Qzl0NVJlMXA3QWVfSWJwbzlQVEJxcVZJU21CeldyY0dud0JPUThjOU4wT2otZnF0Y0E5Rk1lek15N01QaHI1UzM5MXpGbVVsNlVVZUdfUXF5ZWV3?oc=5",
-   "pub": "Wed, 02 Dec 2026 03:14:12 GMT"
+   "title": "[게시판] 농식품부, '2026 농산물유통 혁신대전' 개최",
+   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9neXA1VnhoQXhFWkQzVXVlY0EzM05QMUxOVzFFTGlZWUFxYkNhUXBpY1A4dnRrLWJvcGo5eEdYRTNiZ1VQOWVISFB4YnlzV3EzMVZQTnJBUDgzSXPSAWBBVV95cUxNcjJMY1NudTNLZVdxeS1hQnBJYTlFdlhyOGZfYzRwRmJPelRzcFI3dS0wcWNhT0xPVVJteEJQaTM5ZTZUMHNUazZWNk9RbjlzVXE4NXJKb1BtdkhoVlY3VGc?oc=5",
+   "pub": "Thu, 03 Dec 2026 04:00:01 GMT"
+  },
+  {
+   "feed": "원산지",
+   "title": "원산지 표시부터 건강기능식품까지…인천 소비자단체, 생활 속 권리 알렸다",
+   "source": "인천게릴라뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ya29HRkhvTGRaWmpVaGhxVjl4cUJaSnp1Y1k5aENsa2VxcXh0YnI3X1BLb241VHJraEZHbG9wOG94cHdTa2ExUUxYN1MwWmNfVUdVbXR4cGpncE5laFVFWkhHZWtvQ0k?oc=5",
+   "pub": "Thu, 03 Dec 2026 09:12:40 GMT"
+  },
+  {
+   "feed": "주요뉴스",
+   "title": "“동료들, 위험 느껴 송곳 치웠다고”…세종 중학교 피습 유족 증언",
+   "source": "한겨레",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiV1piZlB3QWdZSkZzeGoyM0cybUxqcGkwZnFYMVlMTFZ6by1VeVJrZXVLazVKWUdWQzd0WGFGbjJPQnZpZTdBLW5oWWg3eW9LbFA3SkxUak1OYnJCV3BhMEpLNHFaMi1B?oc=5",
+   "pub": "Thu, 03 Dec 2026 11:12:00 GMT"
+  },
+  {
+   "feed": "농식품부",
+   "title": "충남 아산 네이처오다, 농업과 기업의 상생협력 우수사례로 농림축산식품부 장관상 수상",
+   "source": "톱뉴스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41SmtBdjFGcjhHODJFU0NsaG9YTV9COFhfM2lTdzM5V0RSMy1QUWJ2Y2NZMVd0TFRiVDBvbjZJYkJ2Smp2T2dDZ0tZQkNqUF91UksyNWx1MDdVR09McElGb2lfQjh0SWJONHQxdWVraw?oc=5",
+   "pub": "Wed, 02 Dec 2026 22:22:00 GMT"
+  },
+  {
+   "feed": "원산지",
+   "title": "정읍시, 12월 4일 김장철 대비 수산물 취급 업소 30여 곳 원산지 표시 특별점검",
+   "source": "뉴스미터",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51Q0NDTnFfd29rUkdoc3FJdzRKc2FIMU5vd2J1VXJBbGVIS05NRGRhWlc3ak0wc1pPcjFhYTFIUm5mNlRGdnJrNW14YS1mdVFC?oc=5",
+   "pub": "Thu, 03 Dec 2026 08:20:21 GMT"
+  },
+  {
+   "feed": "주요뉴스",
+   "title": "2027년 예산 825조 원 확정…양극화 해소·민생안정 대폭 보강",
+   "source": "대한민국 정책브리핑",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5SjRVekxuM3ZadEdLdXhRdldrTW1JTlJQSnFHZlg4ZF85MTRVRkRlX1dKam9jM3dxaDg1RnhwT2k3MHNxRnAzaTNIZ2RKenZUZG1xOFU3MHltSzI1Y3BpV3FmNnBwdjk5REp6QQ?oc=5",
+   "pub": "Thu, 03 Dec 2026 10:30:30 GMT"
+  },
+  {
+   "feed": "농식품부",
+   "title": "[게시판] 농식품부, '2026 농산물유통 혁신대전' 개최",
+   "source": "매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jUDZXOHhmTzFEM21uSGtfYUhOakpDQUhVclNEZUNtU2R4UGtjQVh2Ui03b0I2T3hIMGRWU1hDOEhvV2wxNXp1VXc4dlFuRHpyUFE?oc=5",
+   "pub": "Thu, 03 Dec 2026 04:00:01 GMT"
+  },
+  {
+   "feed": "원산지",
+   "title": "대구세관, 원산지 둔갑 등 불공정 무역행위 차단",
+   "source": "한국세정신문",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ieTZFWWI5d3pkd0huMXBheDVzaklLSGQ0U0pJUFFTbkN0dEo2bHJzT3RsSTJnaEFEU2VsRmVieDZjbTNNVlI1Qi1SOGJUT09fMmhUb1RKV3dMY1BRalAwNlFfTQ?oc=5",
+   "pub": "Thu, 03 Dec 2026 05:59:12 GMT"
+  },
+  {
+   "feed": "주요뉴스",
+   "title": "대통령 \"마약 전면전\" 속…중고생 포함 필로폰 유통 일당 53명 구속",
+   "source": "KBC광주방송",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRaGRGYmhHU0FJVEY1Z2RTZFlSc2tYZTUtckJlRW91QUxEcHh1aXZYSUR4dzBFVHQ5V2pqSjFRTjVBWUwwVF9Fa2dla3RXU0tYc2RUaGxVZTJLelN4X0x2TDln?oc=5",
+   "pub": "Thu, 03 Dec 2026 06:17:44 GMT"
+  },
+  {
+   "feed": "농식품부",
+   "title": "내년 농식품부 예산 22조 8,536억 원…‘역대 최대’",
+   "source": "영농자재신문",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0eFZfQjVQUU4yVGM5ZnVFX0pNSlJXTWNmYV9fM3k2UnZWWUg0bllLUnd2eXd4Q2xQeEZvYjFZTTh1UGZ5dDNydVREQTdPbU0tT2lsUDVnRWo5c2Rh?oc=5",
+   "pub": "Thu, 03 Dec 2026 06:37:45 GMT"
   },
   {
    "feed": "원산지",
@@ -24,59 +87,101 @@
   },
   {
    "feed": "주요뉴스",
-   "title": "서울중앙 부장판사·단독판사회의 각각 소집‥'대법원장 탄핵' 논의",
-   "source": "MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14cDJZOGR0N18zRksyTHdUb0kzYlRROVdNSjhPMV9tVDBBa0IwY0pOZmwwRFVsVE53eE03Z1kydEFfRE1Fd2pOR09UYW9pQVdvTnN4NU1vcWUyc0FucFRPUlgyMEs1RkpYT1J4Q0pheFlCRW5TSGNB0gF3QVVfeXFMTUE0N2FhYVRtY3dQdjd1cGZndWFLYlVpQVVYNmo0TFZ3QXB1Vjd2d0h5LWFMVVY3OFdheEZhMDZPSEpGU0I4dTZ6ZDFNLS1CcmZsbTJWdHo4S0loVmxSX3pwZW5JanlFajltY3N5dTV4OTV2Wk1xMWs?oc=5",
-   "pub": "Wed, 02 Dec 2026 07:17:28 GMT"
+   "title": "반성 없는 윤석열 \"대적 세력 다스려달라\"",
+   "source": "조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3NiVW9ncXZ0VjlKWENfaXdKd1JIbHZZTlZmcUpoQ0QxQVpRTFZBYzQ3dFZaa2NZUmlxZ0Z3UEdrc0dNbnh1Vy1xQ0lxb29oS1VuNXVoQ09EOUw0V24zT1BtSkNvQVl4Z1dHM2xjYk9yb01PZkxqTnpBcUNtenZQRmtPeDVMbjQ?oc=5",
+   "pub": "Thu, 03 Dec 2026 06:26:36 GMT"
   },
   {
    "feed": "농식품부",
-   "title": "아산 유기농 쌀 판로 넓힌 ‘네이처오다’, 농림축산식품부 장관상 수상",
-   "source": "아산데스크",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOOXpWNnoyb2pSNk9qZ3JrWjNseU5Ubm5jeGpobVplZ25NV2x5eXdUelpkcGpVcHZJVUQ1b0U3Wmw5QWRWRW8wazRlZkVQa3N6SjdIcC1iMlowazRKYmd0ZE5oRmZmZjhNdE5N?oc=5",
-   "pub": "Wed, 02 Dec 2026 04:49:09 GMT"
+   "title": "농식품부 예산 22조8536억원 역대 최대… 한식 진흥 지원 146억원",
+   "source": "식품외식경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ENi1wUkJnd2VuX18tVTZxRUFQUm12dXVMdVdhVFVxR082ODk4Rkpob3RaOE5oaldwZVJ3dkJuSU9wcWdNa0hzQ25pUHl5emdobzhpM0s4blZxak9wRlFLTzB5SjJIVUxvdzlDVA?oc=5",
+   "pub": "Thu, 03 Dec 2026 07:04:46 GMT"
   },
   {
    "feed": "원산지",
-   "title": "[정읍시] 오는 4일 수산물 취급 업소 30여 곳 원산지 표시 특별점검",
-   "source": "투데이안",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlNidllSd1lXN3Jzdldqc3RfN0NPbGlIaEEtLU94UllOQmx1NXdTTEZZRmZ1clRraHhjTkVzQlFubjlySEk2TmJwR3Z0TVNpMklkSDY0VFBkdWJ3Y2IycUtXU2N6NXJv?oc=5",
-   "pub": "Wed, 02 Dec 2026 01:26:57 GMT"
+   "title": "경상북도, 원산지 둔갑. 위장 수출 막는 협력체계 구축",
+   "source": "CBN뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PYmY1UVNDRDBXVzQ3MXJ1aG1JVXl0UWd2QU84Z01JSktOV0ZMTFQ5ZWZaZ2Rjd002ejR1di0tdjhtMGdXSGRKQmlxU05GdU5oV1g4?oc=5",
+   "pub": "Thu, 03 Dec 2026 06:44:22 GMT"
   },
   {
    "feed": "주요뉴스",
-   "title": "최민희 “신천지 의혹 책임 안 묻겠다”면서도 ‘신도 입당시기 공개’ 요구",
-   "source": "한겨레",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sMEh6cFQwZ3c4R1pOdEp4dlM3bTVuS3VYZ0VSYkpZYXJBTEtidkdTMGFGOXVTV1h6LVBKT1d6RXJKRV9JdGRZQzR6elR3SUFDWkFEbEk0dk0yRDJTOG1CWTJrN3lUME5EVWxkaVVJM0pEMDRi?oc=5",
-   "pub": "Wed, 02 Dec 2026 04:33:00 GMT"
-  },
-  {
-   "feed": "농식품부",
-   "title": "\"학교와 지역의 상생 방안 모색\" 교육부·농림축산식품부, 농어촌유학 활성화 논의",
-   "source": "한국강사신문",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PT1BhRk1KaXRwOElDQzF6MnRGeG5KQnV5RWVtODVLSlUzYnc1QXZxVElteTY2bUxmYm45N0ZZR0FXVzRBSXdkaFYtZVVzRU40NWlsS3ZoX21kak5uaEdBa0FTeUdRUkpFWGZBZ0xpd2k?oc=5",
-   "pub": "Wed, 02 Dec 2026 09:00:00 GMT"
-  },
-  {
-   "feed": "원산지",
-   "title": "정읍시, 12월 4일 수산물 취급 업소 30여 곳 원산지 표시 특별점검",
-   "source": "전북제일신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByZEt1R040NUlkWURWYURLcUpCdHphUDdGRnk2ek9scnVtdjJEQjlEV3pYQ3pfV2JZY1I5YVRnZXcwNnRiczE4YWVaOHBtOU9MZ2F5RGIxLW1wdlVpNkcyb0VnQV9oVE9SY3c?oc=5",
-   "pub": "Wed, 02 Dec 2026 00:53:22 GMT"
-  },
-  {
-   "feed": "주요뉴스",
-   "title": "[경향의 눈]12·3 내란 2년, 길 잃은 내란 극복",
+   "title": "대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
    "source": "경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03eXRhWTVYZW9wRmZka2xXcng0Zk5KUjVrNWhfMFJ3TXJZZk8xZWZjVjlQRFFtZVJXZnZlVUctN3JrMGdtakZNN1NScDk2YXNET2trRkIxR3RHUdIBX0FVX3lxTE1NYUwxQWpHbUFob0s3ZDdXVkM4Z2JqQWltTHEwdFVBaXRfRUY3VkVLc2RYand3Um1Bc2xaTEZxQ2w4ek5Ca1dwTGFoYkM1TWZvMzRUVnZ0Q3JlRmpqUk9N?oc=5",
-   "pub": "Wed, 02 Dec 2026 06:14:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMMmNIcnktbFQ2LWViZl9nd1hxQmItbFZtZ3c5dU9Bem1CQ0tSSEJwOS1CaVhYUGZfR25BZ2VYQmxCVHgxU0hMV01BVFNxeG1EeFZZTGg3OTJRQdIBX0FVX3lxTE5GZW8xNEpOZkt4NG01TmlXM19fLVozUnpxbmtzbEJKODNrbDQ2SEw2Qm45TGdDRGIzNU1xcVVUV2tjVUtibV9ULU51Y1BfYzFGbF8tNnBUb3FEa3FBWGNN?oc=5",
+   "pub": "Thu, 03 Dec 2026 02:14:00 GMT"
   },
   {
    "feed": "농식품부",
-   "title": "영양군, 디지털 산림지도 구축으로 농림축산식품부장관상 받아",
-   "source": "경북신문",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lOXdIMi1EX1hDZXJoMzQ5UFFOeHg3WnVyWWZpdFh5RG5tc1g5QV9fdTZSQlgyRUdWbjRKb1pKdkt4NUtjQVYtLVV0WElCeG9OMHNEVk4zR1o?oc=5",
-   "pub": "Wed, 02 Dec 2026 02:05:21 GMT"
+   "title": "농식품부 내년 예산 22.8조 ‘역대 최대’…공공임대 농지 매입 2배 확대",
+   "source": "경기일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CUkNTelhtdHpaQTNtOVJPX3g1bFhXaHd4QXNpLThTVWNjLUw3dm5mNVY3RDNSbVZMdGdNRmpOLVM3dU5jSEZjSHBZV0RjaXRzRVlYQ18zU0x3WVk?oc=5",
+   "pub": "Thu, 03 Dec 2026 06:56:15 GMT"
+  },
+  {
+   "feed": "원산지",
+   "title": "경북도, 원산지 둔갑·위장 수출 막는 협력체계 구축",
+   "source": "대한투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TU0tMV3BoRWcydmdjMEFNN2gzS2ZfbldqMEcwdDg5dlhOWWp4YldpSlMydVVUcmtQTjNQSXBHWm9mN08zZEF0RWthMUh4NzZkT1lVVndnV1NJLUtTV3pMMTBCd1lHR3R4NWc?oc=5",
+   "pub": "Thu, 03 Dec 2026 07:59:15 GMT"
+  },
+  {
+   "feed": "주요뉴스",
+   "title": "정점식 \"계엄 반성의 뜻 이어갈 것‥李정권 출범 이후 연성 내란 중\"",
+   "source": "MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xWjI3SEl5bDhwNFRVbEcxY1NkYTVEMWxWTUZCM0dZeVRpVFB4TjBvUXJxMU0xRkVpM3hyX3MyRlhSU0gxeGJLeFJTT1ZGbDZ2dkFlSnV1TkdFWUlNUmFFajNtTktBTlJhUDlsUmI3MVpHSjB0a2gwYtIBeEFVX3lxTE9sZWdqTUFVQThtb0RrVUNXYnhMTTJ6OFN6RUVxU0VubVZDV1M2V0tQRk1TLThqMnlwOVA4RldzeXNSclRNTnB6ME9LMGM4SVNNQ0djSjRkNkhZaVBybVZxbjlpOFpFdjc4N2Rycy1HblhTUU5SdG1KbA?oc=5",
+   "pub": "Thu, 03 Dec 2026 05:08:06 GMT"
+  },
+  {
+   "feed": "농식품부",
+   "title": "내년 농식품부 예산 22.8조 확정…역대 최대 증가",
+   "source": "MTN 머니투데이방송",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tUmFlS3VqLXdDUll3cjRkeHhqb210UDB4eEIxd0dyNFRXd0EyTW5mMDNTLXA5dG9HWWxwWWEzVno2WFBYbENHTlVTMGM4SC1jc1dDSFZLd0JPbXpRU19Z?oc=5",
+   "pub": "Thu, 03 Dec 2026 08:37:34 GMT"
+  },
+  {
+   "feed": "원산지",
+   "title": "제주도 식육가공업체 위생·원산지 집중 점검",
+   "source": "제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xcldxVnNGZjlkc1JfOWk3QnI0QW5ybnY1Mk9GUlIweFRtaVp1TmlOSlQ2bTRqRmFYajBqVmNqWmlLX3NBN0c2OURKTTgxQ2JpMF83SEZPWnFfTjVZYnM2SkgxcFlIeFk?oc=5",
+   "pub": "Thu, 03 Dec 2026 00:40:22 GMT"
+  },
+  {
+   "feed": "주요뉴스",
+   "title": "서울중앙지법 판사들, 7일 회의 열어 ’탄핵규탄’ 논의",
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdUc1ZFE1b3V2U1hweEpicFBlczA1dHRCRy1tTHhmVUdXLVFSRXlqQ3R4Q3pLR3lSdDNKaGMwZWEteGF3RW9ENHdrY2RNMmtzV0VwV2dQOVZMdFNhQ09PenhRRGpwV1k?oc=5",
+   "pub": "Thu, 03 Dec 2026 01:51:00 GMT"
+  },
+  {
+   "feed": "농식품부",
+   "title": "농림축산식품부, 2027년 농어촌 기본소득 시범사업 신규 참여지역으로 19개 군 선정",
+   "source": "누리일보",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50WFN0UUtPOVFxWnZiWTBSWjhZYnRMMFBDTkE4OTVzLWhoRHlFb19yRVRLX1lCWkRmQlhaeFM1SmU5TDJuaXNnN1M5M01GMTZRRVo4TVhlYTJzcUhV?oc=5",
+   "pub": "Thu, 03 Dec 2026 10:50:37 GMT"
+  },
+  {
+   "feed": "원산지",
+   "title": "김장철, 수산물 원산지 표시 더 꼼꼼하게! - 카드/한컷 | 멀티미디어",
+   "source": "대한민국 정책브리핑",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rYlB6WlJsY09hM213MXV4b2tXVjdlQUNQb0VPODl3RWlnRy04SzV2U0lGdzhuLVJXVXI4NHVGSENKMWF6RkF5XzlvYkUtdzhBVHYtM1RLXzhPUElBbnpOS3dGTVhERlJ4ZXh3TUVR?oc=5",
+   "pub": "Wed, 25 Nov 2026 02:34:37 GMT"
+  },
+  {
+   "feed": "주요뉴스",
+   "title": "포항시, 내년도국가투자예산1조5,637억원확보…민생회복·미래성장발판마련",
+   "source": "데일리대구경북뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMENWU0o2V2wtVEtJR1lVWTZvUU9Fc05jb09mZnN1VkpENzFJb1FYZV9qVHFDell4bVpWX0xiVm5mNHlBY1dUeXRsTEkzWEFqckZPNGF4T0x5M2pTYXMtbG9mUXladw?oc=5",
+   "pub": "Thu, 03 Dec 2026 07:08:50 GMT"
+  },
+  {
+   "feed": "농식품부",
+   "title": "농림축산식품부 장관, 공공거점동물병원 현장 방문",
+   "source": "저스트 이코노믹스",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12bFZUbGFkQVE2T1pOU3BVZWd6a0hzMURDTGUtalBLcHpzdi0xanZLSzlPMnZIQUxkQ2VvQ1BYWHlxaXRJRUJoYlNlT0doWTNObTJqWjh5cV94dzItaUZB?oc=5",
+   "pub": "Thu, 03 Dec 2026 11:08:00 GMT"
   },
   {
    "feed": "원산지",
@@ -87,129 +192,24 @@
   },
   {
    "feed": "주요뉴스",
-   "title": "UAE서 추방돼 인천 온 순간 '철컥'‥집에서 9억 나온 이들의 정체",
-   "source": "MBC 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NTWkwLWI1WXJWdkpWNHFhd0JyaFVpRU41b0pCNE9BZXNicUR6WEVwS2U4bkJxWW1RYW9CRzh2MnBFQnBrVGZRLXhqMHVVVXJnYzk3bW1jNERka1pYLXRrdURsdERNRUtCbmFHd2N1cUJpeEVUZWo00gF3QVVfeXFMT2ZJRDl5NHdUQk5PYUt4aFJ4c0NybDlIeVhfeFpGOVBXdTlBSmxUakZ3LUpMMHlqa21tOGE5dFhtRmRHNUQxa0tDMF9HZlpGa3IzcU80Q0RBSDdLX0Z2V3JXNTg0N0ZRV2Z3Vnl0WnVTU2M5WGYwc2c?oc=5",
-   "pub": "Wed, 02 Dec 2026 08:23:24 GMT"
+   "title": "[속보] AI 부정행위 ‘세무냥이’, 구속영장 기각",
+   "source": "조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEVLODM3enByVmVZbUpub3JXR0FXbVVXUm51d0g2T2c3VjlhbXdEQlFLWlVoYnQ1cUdfaFZ3ZjJUV1RaWi1NQXdQdXRxVzhwQjdTZUtLYzJ4dHRuOTQ5YUpBeTJpNXNVQnh3d3habDhuZjFhakxVQkpvb3NzdWtEX3F0MnBUQWc?oc=5",
+   "pub": "Thu, 03 Dec 2026 11:21:00 GMT"
   },
   {
    "feed": "농식품부",
-   "title": "농식품부, 아르헨티나서 첫 중남미 스마트팜 로드쇼 개최",
-   "source": "BBS불교방송",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Db0VQODRHb2hUalJxZXp0V1VwSWJwQUJ6X2tPUndzLTdHSng2NGVFVS03UU9KVHJkSm54M2RfdjBPR2FuYXVOVlBVZVBKYnZFMjBOLWhzVzJFb3gwQTA5Z2VNb0ExeEdPYnE4?oc=5",
-   "pub": "Wed, 02 Dec 2026 02:00:00 GMT"
-  },
-  {
-   "feed": "원산지",
-   "title": "[칼럼] 국민이 믿고 수산물을 구매하도록 김장철 원산지 표시 더 꼼꼼해야",
-   "source": "케이에스피뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00cWh1bmFTZGRuMmJmRGF2VHBPMVNjaDVEd3FmcXVRTzBsbzNzZWxaSE9XU3Z1X0RfZVpoTk9mVWw5RlN6?oc=5",
-   "pub": "Mon, 30 Nov 2026 21:05:00 GMT"
-  },
-  {
-   "feed": "주요뉴스",
-   "title": "이 대통령 “한지 유네스코 등재 자랑스러워…세계화 지원할 것”",
-   "source": "KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yQ1FENndUNThZV0RKVWRPOVBIcWN5RXBLZnYySDctWGk3a1lHWjFHTU04OHlMVkhDVWRvZk5hMk9yOHdNV1V6UXhidkFiYkNGd3hLemlZVlVGMkk?oc=5",
-   "pub": "Wed, 02 Dec 2026 08:11:00 GMT"
-  },
-  {
-   "feed": "농식품부",
-   "title": "재생에너지지구 지정을 통해 영농형 태양광을 질서정연하게 도입하겠습니다.",
-   "source": "대한민국 정책브리핑",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbTlib0g2NFZ0SzRxUWlJai14a3N1ajNseU5wOUluRTl2Ml90WDNSRVo2aVAtdkdQdGllbmlNTDZzTHlocnEzM3ZZSWtQN2R0X01feUhoOWRnNVFWTE56Mi1VblFUMlhOcV96cV9Rb3B6aHVvNVBaUUVXMExaNGxnd0pXTGlUWXJi?oc=5",
-   "pub": "Wed, 02 Dec 2026 06:12:21 GMT"
-  },
-  {
-   "feed": "원산지",
-   "title": "정읍시, 12월 4일 수산물 취급 업소 30여 곳 원산지 표시 특별점검",
-   "source": "웹이코노미",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Rcm00NkVaTGZ4cUxmZlZsYWRsYzFoX28zN3BzWWhiQVhIWk10X1R4REVBdWlhV0JLY3VPQkd1eWt1Um5WdUFja2ZlYl9fT0ZLbXJDQW1ETzRlQmJYM2Y0czFuVk45dzRCdlBSaGdfRWtEdw?oc=5",
-   "pub": "Wed, 02 Dec 2026 01:46:18 GMT"
-  },
-  {
-   "feed": "주요뉴스",
-   "title": "전주에서 유치원 버스와 SUV 부딪혀…21명 부상",
-   "source": "KBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEeFhnTi15TkNtNWxCS2lTYTk3QUhMWHBkSmdCU0ZmVEJSTTNOSnFHdkJBMWZUNzlXbXp3bGZzTzNDTnA3alpEUzVjVWpPdFVZblVTUXlXbUdtMUE?oc=5",
-   "pub": "Wed, 02 Dec 2026 07:12:00 GMT"
-  },
-  {
-   "feed": "농식품부",
-   "title": "[인사] 농림축산식품부 실·국장급 및 과장급 인사(11.28일자)",
-   "source": "팜인사이트",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zRXFkSG1zWXlnS2pQQkN6N0ludHNoX0FEWk5tWEg3MHV5Y1gtWlZjNkNtU182OFdvcEQ2VkhXZ1FDVjJnTHVYSFpCbkZBSkg3R0ZXS2psellxSFl4ZVhGcm1YU04zVkhDbW1YMXNR?oc=5",
-   "pub": "Mon, 30 Nov 2026 10:12:00 GMT"
-  },
-  {
-   "feed": "원산지",
-   "title": "[정읍소식]수도사업 운영실태 도내 유일 우수 'A'등급 등",
-   "source": "뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBQ1JydkEyOW1mazNva3NNenZGOU96VExtT2JYTWFqalo4Mm1sY19SSFJaS3phOF81LWtMU2VpeUJUMkxVbW5kWEREbWFWQlF3ZWwtcGFBWjVyWUNDTXkyUNIBeEFVX3lxTFB3amwwYlBlRUxLcW5relMtcWpqbXg4ZXM3ZXNqNUdCcnhBWDRKYXB6WWlhdXQzdnFWUmVQTlNkSWJOTm5MSjNOaVl1WWhUSUgwX21IMFFHQTdkOW9md0FNY3VIdW1tSUgtRHI3Y052eVZsbFdXVVAySA?oc=5",
-   "pub": "Wed, 02 Dec 2026 05:32:24 GMT"
-  },
-  {
-   "feed": "주요뉴스",
-   "title": "민주당, '2037년까지 정년 65세' 법안 3일 발의한다",
-   "source": "한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hM09WcEZyZ3N0cVRqVTllMVduRkRJWTEtX2RxbmFfTnIwQTFxd0lzdzlrTV9HeFFXRk9kTGVFM1pwT0h5cXVrSEppWVU2SkJMYnlYMG5jMUhZdw?oc=5",
-   "pub": "Wed, 02 Dec 2026 03:16:45 GMT"
-  },
-  {
-   "feed": "농식품부",
-   "title": "충남 아산 네이처오다, 농업과 기업의 상생협력 우수사례로 농림축산식품부 장관상 수상",
-   "source": "www.koreasprint.com",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92d0pNbVo1NU8tVTdlZlJjeFhlTUNJMnRWQ1BBUnBVVVhXZVNfWGFOTlRIeTVUSlpGZzFwc0t3MlJlQWp6OUtNZF9qMEFhQ2I2SExpXzFaeGZDUFVoSndDQV9mX0htd0p2RHJEMXdR?oc=5",
-   "pub": "Wed, 02 Dec 2026 07:03:00 GMT"
-  },
-  {
-   "feed": "원산지",
-   "title": "‘프랑스 초콜릿’ 내세우면서 원산지는 비공개… 투썸 케이크 논란",
-   "source": "Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZE5yblhQR1pyaVotQzU4QjV3eUNXbVdOWkFJcURvOHl4NFFhUEpCSGZPQW9xa3AtY3JMbXFNMFBYdVZMUDB4R1FEd29xZVNLWGRaQXR5N0NwbTFHeUd6ZTRpY2ZfWW55cHo0SExoTTRVT3d0VjVfSHRDVGh2X2EtdUh6VkhXZ9IBmgFBVV95cUxQUWE5RXRvZF9WaU1oOHZGSkVKM19ldkRFSGxVY3J3YjFld1NrZFVORUJiYTFlWlBoUzhRYTgxZ3NYckVaZXVZZjNISHJfampXTXR1Vjh4UnJhQmhELTg1S3paenB4b0NPSEZsdEZLTjJhZkpuMFRsaHZzR0NmVUpMY29ZNDdXSHJQQ09aRWJxSEthZjVSamFWUHN3?oc=5",
-   "pub": "Tue, 01 Dec 2026 22:10:00 GMT"
-  },
-  {
-   "feed": "주요뉴스",
-   "title": "\"하늘도 무심\"…숨진 세종 중학교 행정실 직원 빈소 '눈물바다'",
-   "source": "연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FN0ZraWxDOVdneUE4d0xIci1FTW5xNWFuSWw3eWxPNl92TkVNN2hTRDRwTDI0NTFNbzRDTzZWaTY2VjZjb3p5cW9LOXZueC1DZVZKbDlfYzFxSWPSAWBBVV95cUxQbG5oUnhESF9SejlObWlDNkVtbVg0c2ZoT2VuUC1FV0ZNZjRvSE1sVDhicmhqajlJa0FMNDdCYXJhTXd0Y1VjR1hZSmt0eUV4TzdCOTc3WVM2dVkyQjIxcHI?oc=5",
-   "pub": "Wed, 02 Dec 2026 01:37:49 GMT"
-  },
-  {
-   "feed": "농식품부",
-   "title": "[인사종합·30일] 농림축산식품부·충북도·연합뉴스TV",
-   "source": "세이프타임즈",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hT0lfZW52b1ZzcDBxcVZEeERCamVvNEptdHNJN1J6eUVrdFRQeU9FelJmdkZBR1E2MlJJcmJtOXdSN3FXblFRQ1JMZFk4UzNOaEE1S0ZWSWw1NjhBSlRvWTdrU1BhN3BHYTFTOUdzb9IBc0FVX3lxTE1MdjNlUFBscENpMThnUVJiTkhKcmVNbnFJTmFtZVI2aDFYeVh4T28zWTVJX3ZzTFhoS3RpNHJObFFhejZaT0JqSmN0MnI3Mk55VlVDZkxST2pxd1hLbnRjdjdLUGcxVHZIajZfVERLMEUxMDQ?oc=5",
-   "pub": "Mon, 30 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "feed": "원산지",
-   "title": "홍천군, 김장철 수산물 원산지 표시 특별 점검",
+   "title": "[포토뉴스] 춘천 사북 선도산림경영단지, 농림축산식품부 장관상 수상",
    "source": "강원일보",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLNi1QVUhQOUFYUUZmXzdHZWlMWE1RdFo2UTdGWTRaZkxRRzRnTGNLQ0NkdUhjUmpDMC1IMkY5el9nRVZZak9IVHVCSHFCdE5RZDB3RkFUMzV1bGs?oc=5",
-   "pub": "Thu, 26 Nov 2026 15:05:00 GMT"
-  },
-  {
-   "feed": "주요뉴스",
-   "title": "[사설]이임성 조작기소 특검, 정치적 중립으로 진실 규명에 진력하길",
-   "source": "경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTLVR1S3RxUjhuZzVRTmI4ZnJNRGc1dDJDMHNQVVRJLXVVcHMzUkJJNFQ1dkFOd05WVW9ramwxMjVINU5LRlM1TElzc3p0YWNfZ1lEQUZzc2x2Z9IBX0FVX3lxTFBWMzVPRGJSYUV1WWVlWmE1ckFFUUZXZFhDSTg1Sk5KbHlqR2hoOHZ1OXBVVkFCTlZtMm1RUUlnbmxJV0pVa1JCWHRwWVlSaEVGaDZBdjlOblhwWlJqS1hN?oc=5",
-   "pub": "Tue, 01 Dec 2026 09:07:00 GMT"
-  },
-  {
-   "feed": "농식품부",
-   "title": "오늘의 인사-농림축산식품부, 연합뉴스TV, DB그룹 외",
-   "source": "경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NMUk4VEZ1c1Z6ampiZFIwUkE2ejFJR0k0RGNUQVBsSlBGaGFSNzFNVTVRS21uQUJRQTZNRzdTU0U2U1pNeDdiTmdZMVZlUUtVcmlFTEFHNzdTd9IBX0FVX3lxTFBqLUEzMEUwM0VydWM4dEprVFJtQnFkM21nVkNSMzBXZDJoWmZZcVBLcVZ2MUZ1TEs5dGlDRkhRaUNxcmhNeVdPVkV0V0FPRVROemo4V0dLbktxb193YVRV?oc=5",
-   "pub": "Sun, 29 Nov 2026 03:22:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXb2VxSmYyY1Z4bERJWTloRER0em1lbHNkaEZVVUctaEhlRzZMWXRhbFNnc1JxbTU4OXdNQnV2WDZvVGl5QWc4TU5wRjJRNzcxVkZQZ1IzanowNTA?oc=5",
+   "pub": "Thu, 03 Dec 2026 09:05:58 GMT"
   },
   {
    "feed": "원산지",
-   "title": "투썸플레이스“케이크 원산지 미표기, 법령 기준 준수… 의도적 은폐 아냐”",
-   "source": "내외경제TV",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fRWl4ZF9URGc1d2lXUFpSLVItdTFsRWRWNXZCRjhOcWpLbGZzSFFIbFZYYTh1dlBBWDJmWl9SZTJGcjBrYm1jMDRKWlVjckstZklkRlgwUmpaVWkxLWZHQnFqX01LZlJXZGFr?oc=5",
-   "pub": "Wed, 02 Dec 2026 08:22:53 GMT"
+   "title": "김장철 수산물 원산지 표시…관련기관 합동 단속",
+   "source": "KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpb1hZajRhRVMyYmZ0RDZ6a1RfWi1XNEtPOTVaN1dFVWEyU1dZZFZQMHFZYkI4MnZ2RjVnbWQ4T2FxNnBiWFV1QmdrektPVnRDZnFRQzVidjNYRHM?oc=5",
+   "pub": "Sun, 22 Nov 2026 08:00:00 GMT"
   }
  ],
  "errors": []
